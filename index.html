@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FIFA 2D</title>
+    <style>
+        body {
+            background: #111;
+            color: white;
+            text-align: center;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding-top: 10px;
+        }
+        canvas {
+            background: #1c7c35;
+            border: 3px solid white;
+            display: block;
+            margin: 20px auto;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            background-color: #1c7c35;
+            color: white;
+            border: 2px solid white;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+        button:hover {
+            background-color: #25a044;
+        }
+        select {
+            padding: 8px;
+            font-size: 16px;
+            border-radius: 5px;
+            background: #222;
+            color: white;
+            border: 1px solid white;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>FIFA 2D</h1>
+
+    <label for="teamSelect">Escolha seu Time: </label>
+    <select id="teamSelect">
+        <option value="franca">França</option>
+        <option value="brasil">Brasil</option>
+        <option value="espanha">Espanha</option>
+        <option value="inglaterra">Inglaterra</option>
+    </select>
+
+    <br><br>
+
+    <button onclick="Game.start()">Jogar</button>
+
+    <h2 id="score">0 x 0</h2>
+
+    <canvas id="game" width="1200" height="700"></canvas>
+
+    <script src="player.js"></script>
+    <script src="ball.js"></script>
+    <script src="teams.js"></script>
+    <script src="ai.js"></script>
+    <script src="game.js"></script>
+
+</body>
+</html>
